@@ -8,3 +8,5 @@
     - グラフをPyTorchで扱うためのライブラリ
 ## Visualize
 - https://gramener.github.io/visual-vocabulary-vega/
+- [HyperTools](https://github.com/ContextLab/hypertools/blob/master/readme.md)
+    - for dimensionality reduction-based visual explorations of high-dimensional data.
