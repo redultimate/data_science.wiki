@@ -1,11 +1,11 @@
 
 # References
 ## 講義資料
-- [PyTorchを使ったDLの講義資料](http://cs230.stanford.edu/)
+- [Lecture notes](http://cs230.stanford.edu/)
 ## ML on graph
 - [Generative Graph Convolutional Network for Growing Graphs](https://github.com/arXivTimes/arXivTimes/issues/1135)
 - [Geometric Deep Learning Extension Library for PyTorch](https://github.com/rusty1s/pytorch_geometric)
-    - グラフをPyTorchで扱うためのライブラリ
+    - A library to deal with graphs on PyTorch.
 ## Visualize
 - https://gramener.github.io/visual-vocabulary-vega/
 - [HyperTools](https://github.com/ContextLab/hypertools/blob/master/readme.md)
