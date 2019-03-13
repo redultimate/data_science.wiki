@@ -1,7 +1,7 @@
 
 # References
-## 講義資料
-- [Lecture notes](http://cs230.stanford.edu/)
+## Lecture notes
+- [DL using PyTorch](http://cs230.stanford.edu/)
 ## ML on graph
 - [Generative Graph Convolutional Network for Growing Graphs](https://github.com/arXivTimes/arXivTimes/issues/1135)
 - [Geometric Deep Learning Extension Library for PyTorch](https://github.com/rusty1s/pytorch_geometric)
