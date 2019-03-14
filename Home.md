@@ -3,6 +3,8 @@
 # References
 ## Lecture notes
 - [DL using PyTorch](http://cs230.stanford.edu/)
+## ML on computer vision
+- [9 Applications of Deep Learning for Computer Vision](https://machinelearningmastery.com/applications-of-deep-learning-for-computer-vision/)
 ## ML on graph
 - [Generative Graph Convolutional Network for Growing Graphs](https://github.com/arXivTimes/arXivTimes/issues/1135)
 - [Geometric Deep Learning Extension Library for PyTorch](https://github.com/rusty1s/pytorch_geometric)
