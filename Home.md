@@ -6,6 +6,8 @@
 ## Tools
 ### XGBoost
 - [How it works](https://speakerdeck.com/hoxomaxwell/dive-into-xgboost)
+## ML on physics
+- [AstroML](http://www.astroml.org/)
 ## ML on computer vision
 - [9 Applications of Deep Learning for Computer Vision](https://machinelearningmastery.com/applications-of-deep-learning-for-computer-vision/)
 ## ML on graph
