@@ -14,6 +14,8 @@
 - [Generative Graph Convolutional Network for Growing Graphs](https://github.com/arXivTimes/arXivTimes/issues/1135)
 - [Geometric Deep Learning Extension Library for PyTorch](https://github.com/rusty1s/pytorch_geometric)
     - A library to deal with graphs on PyTorch.
+## ML with quantum computing
+- [Quantum machine learning](https://www.nature.com/articles/nature23474)
 ## Visualize
 - https://gramener.github.io/visual-vocabulary-vega/
 - [HyperTools](https://github.com/ContextLab/hypertools/blob/master/readme.md)
