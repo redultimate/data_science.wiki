@@ -1,5 +1,5 @@
 # Notebooks
-
+- [こういう感じで作りたい](https://github.com/keigohtr/kaggle-ipynb-template)
 # References
 - [Kamishima](http://www.kamishima.net/jp/kaisetsu/)
 ## Lecture notes
