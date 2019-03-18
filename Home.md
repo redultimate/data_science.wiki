@@ -19,6 +19,7 @@
 ## ML with quantum computing
 - [Quantum machine learning](https://www.nature.com/articles/nature23474)
 ## GAN
+- [StyleGAN](https://github.com/NVlabs/stylegan)
 - [Generate unknowns](https://thispersondoesnotexist.com/)
     - [その説明記事](https://japanese.engadget.com/2019/02/17/web/)
 ## Visualize
