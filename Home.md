@@ -4,6 +4,9 @@
 - [Kamishima](http://www.kamishima.net/jp/kaisetsu/)
 ## Lecture notes
 - [DL using PyTorch](http://cs230.stanford.edu/)
+## Techniques
+- [決定木は本当に変換に依存しないのか?(https://amalog.hateblo.jp/entry/decision-tree-scaling)
+    - 線形変換には依存しないが, 非線形変換の場合は結果が微妙に変わることがあるようだ.
 ## Tools
 ### XGBoost
 - [How it works](https://speakerdeck.com/hoxomaxwell/dive-into-xgboost)
