@@ -18,6 +18,9 @@
     - A library to deal with graphs on PyTorch.
 ## ML with quantum computing
 - [Quantum machine learning](https://www.nature.com/articles/nature23474)
+## GAN
+- [Generate unknowns](https://thispersondoesnotexist.com/)
+    - [その説明記事](https://japanese.engadget.com/2019/02/17/web/)
 ## Visualize
 - https://gramener.github.io/visual-vocabulary-vega/
 - [HyperTools](https://github.com/ContextLab/hypertools/blob/master/readme.md)
