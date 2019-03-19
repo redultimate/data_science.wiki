@@ -19,6 +19,10 @@
 - [Generative Graph Convolutional Network for Growing Graphs](https://github.com/arXivTimes/arXivTimes/issues/1135)
 - [Geometric Deep Learning Extension Library for PyTorch](https://github.com/rusty1s/pytorch_geometric)
     - A library to deal with graphs on PyTorch.
+- [GCNのまとめのまとめ](https://twitter.com/shion_honda/status/1107794207391924225?s=120)
+    - [GCNの導入](https://qiita.com/shionhonda/items/d27b8f13f7e9232a4ae5)
+    - [様々なSpatial GCN](https://qiita.com/shionhonda/items/0d747b00fe6ddaff26e2)
+    - [発展編とこれから](https://qiita.com/shionhonda/items/e11a9cf4699878723844)
 ## ML with quantum computing
 - [Quantum machine learning](https://www.nature.com/articles/nature23474)
 ## GAN
