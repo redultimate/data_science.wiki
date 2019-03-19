@@ -1,5 +1,6 @@
 # Notebooks
 - [こういう感じで作りたい](https://github.com/keigohtr/kaggle-ipynb-template)
+- [Conferences on ML and related areas](http://www.kamishima.net/archive/MLDMAImap.pdf)
 # References
 - [Kamishima](http://www.kamishima.net/jp/kaisetsu/)
 ## Lecture notes
