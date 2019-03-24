@@ -23,6 +23,9 @@
 - [Generative Graph Convolutional Network for Growing Graphs](https://github.com/arXivTimes/arXivTimes/issues/1135)
 - [Geometric Deep Learning Extension Library for PyTorch](https://github.com/rusty1s/pytorch_geometric)
     - A library to deal with graphs on PyTorch.
+- [tkipf](https://github.com/tkipf/gcn)
+- [PFN](https://research.preferred.jp/2017/12/chainer-chemistry-beta-release/)
+- [DeepChem](https://deepchem.io/docs/notebooks/graph_convolutional_networks_for_tox21.html)
 - [GCNのまとめのまとめ](https://twitter.com/shion_honda/status/1107794207391924225?s=120)
     - [GCNの導入](https://qiita.com/shionhonda/items/d27b8f13f7e9232a4ae5)
     - [様々なSpatial GCN](https://qiita.com/shionhonda/items/0d747b00fe6ddaff26e2)
