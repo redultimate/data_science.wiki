@@ -4,6 +4,7 @@
 # References
 - [Kamishima](http://www.kamishima.net/jp/kaisetsu/)
 - [Cheat sheet](https://twitter.com/hanaken_n/status/1097045570806411265?s=12)
+- [Deep Learning Monitor](https://deeplearn.org/)
 ## Lecture notes
 - [DL using PyTorch](http://cs230.stanford.edu/)
 ## Techniques
