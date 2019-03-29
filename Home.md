@@ -44,3 +44,6 @@
     - for dimensionality reduction-based visual explorations of high-dimensional data.
 - [dtreeplt](https://qiita.com/nekoumei/items/7f2209295515c3aa1053)
     - for visualization of decision trees
+
+## Statistical tests
+- [Cheat sheet](https://lindeloev.github.io/tests-as-linear/)
