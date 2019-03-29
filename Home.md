@@ -11,6 +11,7 @@
 - [決定木は本当に変換に依存しないのか?](https://amalog.hateblo.jp/entry/decision-tree-scaling)
     - 線形変換には依存しないが, 非線形変換の場合は結果が微妙に変わることがあるようだ.
 ### Kaggle
+- [最近のKaggleに学ぶテーブルデータの特徴量エンジニアリング](https://www.slideshare.net/mlm_kansai/kaggle-138546659)
 
 ## Tools
 ### XGBoost
