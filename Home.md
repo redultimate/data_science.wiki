@@ -19,6 +19,7 @@
     - 線形変換には依存しないが, 非線形変換の場合は結果が微妙に変わることがあるようだ.
 ### Kaggle
 - [最近のKaggleに学ぶテーブルデータの特徴量エンジニアリング](https://www.slideshare.net/mlm_kansai/kaggle-138546659)
+- [Kaggleに登録したら次にやること ～ これだけやれば十分闘える！Titanicの先へ行く入門 10 Kernel ～](https://qiita.com/upura/items/3c10ff6fed4e7c3d70f0?utm_content=buffer4b0f8&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 
 ## Tools
 ### XGBoost
