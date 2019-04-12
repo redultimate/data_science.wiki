@@ -30,6 +30,7 @@
 ## ML on physics
 - [AstroML](http://www.astroml.org/)
 - [AstroAI](http://www-x.phys.se.tmu.ac.jp/deep/mtg201709/wp/)
+- [天文学におけるデータ科学的方法](https://sites.google.com/view/astrodatascience2019/home)
 ## ML on computer vision
 - [9 Applications of Deep Learning for Computer Vision](https://machinelearningmastery.com/applications-of-deep-learning-for-computer-vision/)
 ## ML on graph
