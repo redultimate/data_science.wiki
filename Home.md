@@ -10,9 +10,10 @@
 - [IDAO](https://github.com/yandexdataschool/IDAO-2019-muon-id)
 - [SIGNATE](https://signate.jp/)
 
-## Lecture notes
+## Tutorials
 - [DL using PyTorch](http://cs230.stanford.edu/)
 - [DL基礎講座](https://deeplearning.jp/)
+- [Chainer DL](https://tutorials.chainer.org/ja/)
 
 ## Techniques
 - [決定木は本当に変換に依存しないのか?](https://amalog.hateblo.jp/entry/decision-tree-scaling)
