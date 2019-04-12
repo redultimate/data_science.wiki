@@ -61,3 +61,6 @@
 
 ## Statistical tests
 - [Cheat sheet](https://lindeloev.github.io/tests-as-linear/)
+
+## Data sets
+- [Google](https://qiita.com/ryuta69/items/90dd8d79b12e10606299?utm_content=buffer5c62b&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
