@@ -19,6 +19,7 @@
 - [決定木は本当に変換に依存しないのか?](https://amalog.hateblo.jp/entry/decision-tree-scaling)
     - 線形変換には依存しないが, 非線形変換の場合は結果が微妙に変わることがあるようだ.
 - [A Recipe for Training Neural Networks](https://karpathy.github.io/2019/04/25/recipe/)
+- [時系列データを解析する時に注意すべきこと](https://twitter.com/kitamotoasanobu/status/1125293726018854912?s=12)
 ### Kaggle
 - [最近のKaggleに学ぶテーブルデータの特徴量エンジニアリング](https://www.slideshare.net/mlm_kansai/kaggle-138546659)
 - [Kaggleに登録したら次にやること ～ これだけやれば十分闘える！Titanicの先へ行く入門 10 Kernel ～](https://qiita.com/upura/items/3c10ff6fed4e7c3d70f0?utm_content=buffer4b0f8&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
