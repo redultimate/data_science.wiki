@@ -29,6 +29,9 @@
 -[Kaggleテーブルデータコンペできっと役立つTipsまとめ](https://naotaka1128.hatenadiary.jp/entry/kaggle-compe-tips)
 
 ## Tools
+### [CompEngine](https://arxiv.org/abs/1905.01042)
+- 時系列データの解析
+
 ### XGBoost
 - [How it works](https://speakerdeck.com/hoxomaxwell/dive-into-xgboost)
 - [Santander Product RecommendationのアプローチとXGBoostの小ネタ](https://speakerdeck.com/rsakata/santander-product-recommendationfalseapurotitoxgboostfalsexiao-neta?slide=2)
