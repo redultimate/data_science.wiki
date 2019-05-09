@@ -21,6 +21,7 @@
 - [A Recipe for Training Neural Networks](https://karpathy.github.io/2019/04/25/recipe/)
 - [時系列データを解析する時に注意すべきこと](https://twitter.com/kitamotoasanobu/status/1125293726018854912?s=12)
 - [時系列データのCV](https://twitter.com/whey_yooguruto/status/1125304862005055493?s=12)
+- [深層学習を用いた画像識別タスクの精度向上テクニック](http://search.ieice.org/bin/pdf_link.php?&category=-&lang=J&year=2019&fname=j102-d_2_34&abst=)
 
 ### Kaggle
 - [最近のKaggleに学ぶテーブルデータの特徴量エンジニアリング](https://www.slideshare.net/mlm_kansai/kaggle-138546659)
