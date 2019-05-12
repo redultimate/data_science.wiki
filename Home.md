@@ -55,6 +55,8 @@
     - [発展編とこれから](https://qiita.com/shionhonda/items/e11a9cf4699878723844)
 ## ML with quantum computing
 - [Quantum machine learning](https://www.nature.com/articles/nature23474)
+## 時系列データ
+- [京大気候変動論文の追試](https://qiita.com/takedarts/items/e4dffa6f1946361d2098)
 ## GAN
 - [StyleGAN](https://github.com/NVlabs/stylegan)
 - [Generate unknowns](https://thispersondoesnotexist.com/)
