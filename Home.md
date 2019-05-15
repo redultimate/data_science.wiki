@@ -17,6 +17,7 @@
 - [DL using PyTorch](http://cs230.stanford.edu/)
 - [DL基礎講座](https://deeplearning.jp/)
 - [Chainer DL](https://tutorials.chainer.org/ja/)
+- [DL4US](https://weblab.t.u-tokyo.ac.jp/dl4us/)
 
 ## Techniques
 - [決定木は本当に変換に依存しないのか?](https://amalog.hateblo.jp/entry/decision-tree-scaling)
@@ -72,7 +73,7 @@
     - for dimensionality reduction-based visual explorations of high-dimensional data.
 - [dtreeplt](https://qiita.com/nekoumei/items/7f2209295515c3aa1053)
     - for visualization of decision trees
-
+- [【2019年】データ分析・可視化に本気でおすすめのツール30選（ノーコード型ツール含め）](https://qiita.com/keisuuuuke/items/e7b5cc6a5db04f2c8d5c?fbclid=IwAR0HPr6wkRYgGK9aRZcJYA242QsDlOr1DA0DJCsKp8d089S1MCPD7c9GK08)
 ## Statistical tests
 - [Cheat sheet](https://lindeloev.github.io/tests-as-linear/)
 
