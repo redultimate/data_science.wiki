@@ -5,6 +5,9 @@
 - [Kamishima](http://www.kamishima.net/jp/kaisetsu/)
 - [Cheat sheet](https://twitter.com/hanaken_n/status/1097045570806411265?s=12)
 - [Deep Learning Monitor](https://deeplearn.org/)
+- [機械学習・深層学習を学び、トレンドを追うためのリンク150選](https://qiita.com/tomo_makes/items/cd036e2444a938416316)
+- [Browse state-of-the-art](https://paperswithcode.com/sota)
+- [Collection of Interactive Machine Learning Examples](https://research.google.com/seedbank/)
 
 ## Contests
 - [IDAO](https://github.com/yandexdataschool/IDAO-2019-muon-id)
