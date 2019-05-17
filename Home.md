@@ -59,6 +59,7 @@
     - [GCNの導入](https://qiita.com/shionhonda/items/d27b8f13f7e9232a4ae5)
     - [様々なSpatial GCN](https://qiita.com/shionhonda/items/0d747b00fe6ddaff26e2)
     - [発展編とこれから](https://qiita.com/shionhonda/items/e11a9cf4699878723844)
+- [Deep Graph Library](https://docs.dgl.ai/tutorials/basics/1_first.html)
 ## ML with quantum computing
 - [Quantum machine learning](https://www.nature.com/articles/nature23474)
 ## 時系列データ
