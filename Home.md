@@ -19,6 +19,7 @@
 - [DL基礎講座](https://deeplearning.jp/)
 - [Chainer DL](https://tutorials.chainer.org/ja/)
 - [DL4US](https://weblab.t.u-tokyo.ac.jp/dl4us/)
+- [機械学習の一連の作業（ハイパラ調整，モデル選択）を自動化するAutoMLを包括的に説明した教科書](https://link.springer.com/content/pdf/10.1007%2F978-3-030-05318-5.pdf)
 
 ## Techniques
 - [決定木は本当に変換に依存しないのか?](https://amalog.hateblo.jp/entry/decision-tree-scaling)
