@@ -76,6 +76,8 @@
     - [その説明記事](https://japanese.engadget.com/2019/02/17/web/)
 - [Crypko](https://crypko.ai/#/)
     - GANを使ったアニメキャラクター生成
+## RL
+- [DQN、A3Cなど強化学習の有名アルゴリズムのシンプルなPyTorch実装](https://github.com/seungeunrho/minimalRL)
 ## Visualize
 - https://gramener.github.io/visual-vocabulary-vega/
 - [HyperTools](https://github.com/ContextLab/hypertools/blob/master/readme.md)
