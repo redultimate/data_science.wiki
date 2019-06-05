@@ -79,6 +79,8 @@
     - GANを使ったアニメキャラクター生成
 ## RL
 - [DQN、A3Cなど強化学習の有名アルゴリズムのシンプルなPyTorch実装](https://github.com/seungeunrho/minimalRL)
+## 転移学習
+- [転移学習の体系的な解説](https://twitter.com/shion_honda/status/1135013790041354240?s=12)
 ## Visualize
 - https://gramener.github.io/visual-vocabulary-vega/
 - [HyperTools](https://github.com/ContextLab/hypertools/blob/master/readme.md)
