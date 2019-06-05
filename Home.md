@@ -90,6 +90,9 @@
 - [【2019年】データ分析・可視化に本気でおすすめのツール30選（ノーコード型ツール含め）](https://qiita.com/keisuuuuke/items/e7b5cc6a5db04f2c8d5c?fbclid=IwAR0HPr6wkRYgGK9aRZcJYA242QsDlOr1DA0DJCsKp8d089S1MCPD7c9GK08)
 - [Yellowbrick](https://blog.ikedaosushi.com/entry/2019/05/16/192708)
     - 機械学習に特化した可視化ライブラリ
+- [AlphaTwirl](https://arxiv.org/pdf/1905.06609.pdf)
+    - A Python library that summarizes large event data into
+multivariate categorical data, which can be regarded as generalizations of histograms.
 ## Statistical tests
 - [Cheat sheet](https://lindeloev.github.io/tests-as-linear/)
 
