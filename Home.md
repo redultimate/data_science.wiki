@@ -54,6 +54,7 @@
 - [天文学におけるデータ科学的方法](https://sites.google.com/view/astrodatascience2019/home)
 ## ML on computer vision
 - [9 Applications of Deep Learning for Computer Vision](https://machinelearningmastery.com/applications-of-deep-learning-for-computer-vision/)
+- [深層学習による画像認識の基礎と実践](https://speakerdeck.com/kyamagu/shen-ceng-xue-xi-niyoruhua-xiang-ren-shi-falseji-chu-toshi-jian-rsj-seminar-2019-05-29)
 ## ML on graph
 - [Generative Graph Convolutional Network for Growing Graphs](https://github.com/arXivTimes/arXivTimes/issues/1135)
 - [Geometric Deep Learning Extension Library for PyTorch](https://github.com/rusty1s/pytorch_geometric)
