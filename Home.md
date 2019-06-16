@@ -81,6 +81,8 @@
 - [DQN、A3Cなど強化学習の有名アルゴリズムのシンプルなPyTorch実装](https://github.com/seungeunrho/minimalRL)
 ## 転移学習
 - [転移学習の体系的な解説](https://twitter.com/shion_honda/status/1135013790041354240?s=12)
+## 声質変換
+- [ディープラーニング声質変換OSS「誰でも好きなキャラの声になれる」レポジトリ become-yukarinなどの関連記事等一覧](https://qiita.com/BURI55/items/e9fdf381087b363c1074)
 ## Visualize
 - https://gramener.github.io/visual-vocabulary-vega/
 - [HyperTools](https://github.com/ContextLab/hypertools/blob/master/readme.md)
