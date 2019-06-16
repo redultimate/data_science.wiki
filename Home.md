@@ -9,6 +9,7 @@
 - [Browse state-of-the-art](https://paperswithcode.com/sota)
 - [Collection of Interactive Machine Learning Examples](https://research.google.com/seedbank/)
 - [統計学を使った社会科学系の論文](https://togetter.com/li/1342003)
+- [良い組織を作る方法](https://twitter.com/atsushi_twi/status/1138425511141494785?s=12)
 
 ## Contests
 - [IDAO](https://github.com/yandexdataschool/IDAO-2019-muon-id)
