@@ -30,6 +30,7 @@
 - [時系列データのCV](https://twitter.com/whey_yooguruto/status/1125304862005055493?s=12)
 - [深層学習を用いた画像識別タスクの精度向上テクニック](http://search.ieice.org/bin/pdf_link.php?&category=-&lang=J&year=2019&fname=j102-d_2_34&abst=)
 - [畳み込みニューラルネットワークの高精度化と高速化](https://dena.ai/news/201905-stairlab/)
+- [Top 10 Statistics Mistakes Made by Data Scientists](https://github.com/d6t/d6t-python/blob/master/blogs/top10-mistakes-statistics.md)
 
 ### Kaggle
 - [最近のKaggleに学ぶテーブルデータの特徴量エンジニアリング](https://www.slideshare.net/mlm_kansai/kaggle-138546659)
