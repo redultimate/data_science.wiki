@@ -33,6 +33,7 @@
 - [畳み込みニューラルネットワークの高精度化と高速化](https://dena.ai/news/201905-stairlab/)
 - [Top 10 Statistics Mistakes Made by Data Scientists](https://github.com/d6t/d6t-python/blob/master/blogs/top10-mistakes-statistics.md)
     - [上の「日本語版」](https://tjo.hatenablog.com/entry/2019/06/16/200101)
+- [Troubling Trends in Machine Learning Scholarship](http://approximatelycorrect.com/2018/07/10/troubling-trends-in-machine-learning-scholarship/)
 
 ### Kaggle
 - [最近のKaggleに学ぶテーブルデータの特徴量エンジニアリング](https://www.slideshare.net/mlm_kansai/kaggle-138546659)
