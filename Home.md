@@ -32,6 +32,7 @@
 - [深層学習を用いた画像識別タスクの精度向上テクニック](http://search.ieice.org/bin/pdf_link.php?&category=-&lang=J&year=2019&fname=j102-d_2_34&abst=)
 - [畳み込みニューラルネットワークの高精度化と高速化](https://dena.ai/news/201905-stairlab/)
 - [Top 10 Statistics Mistakes Made by Data Scientists](https://github.com/d6t/d6t-python/blob/master/blogs/top10-mistakes-statistics.md)
+    - [上をTJOが解釈した日本語版](https://tjo.hatenablog.com/entry/2019/06/16/200101)
 
 ### Kaggle
 - [最近のKaggleに学ぶテーブルデータの特徴量エンジニアリング](https://www.slideshare.net/mlm_kansai/kaggle-138546659)
