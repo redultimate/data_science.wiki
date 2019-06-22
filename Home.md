@@ -56,9 +56,12 @@
 - [AstroML](http://www.astroml.org/)
 - [AstroAI](http://www-x.phys.se.tmu.ac.jp/deep/mtg201709/wp/)
 - [天文学におけるデータ科学的方法](https://sites.google.com/view/astrodatascience2019/home)
+
 ## ML on computer vision
 - [9 Applications of Deep Learning for Computer Vision](https://machinelearningmastery.com/applications-of-deep-learning-for-computer-vision/)
 - [深層学習による画像認識の基礎と実践](https://speakerdeck.com/kyamagu/shen-ceng-xue-xi-niyoruhua-xiang-ren-shi-falseji-chu-toshi-jian-rsj-seminar-2019-05-29)
+- [最近の物体検出](https://twitter.com/yu4u/status/1140424398639370240?s=12)
+
 ## ML on graph
 - [Generative Graph Convolutional Network for Growing Graphs](https://github.com/arXivTimes/arXivTimes/issues/1135)
 - [Geometric Deep Learning Extension Library for PyTorch](https://github.com/rusty1s/pytorch_geometric)
@@ -71,10 +74,13 @@
     - [様々なSpatial GCN](https://qiita.com/shionhonda/items/0d747b00fe6ddaff26e2)
     - [発展編とこれから](https://qiita.com/shionhonda/items/e11a9cf4699878723844)
 - [Deep Graph Library](https://docs.dgl.ai/tutorials/basics/1_first.html)
+
 ## ML with quantum computing
 - [Quantum machine learning](https://www.nature.com/articles/nature23474)
+
 ## 時系列データ
 - [京大気候変動論文の追試](https://qiita.com/takedarts/items/e4dffa6f1946361d2098)
+
 ## GAN
 - [StyleGAN](https://github.com/NVlabs/stylegan)
 - [Generate unknowns](https://thispersondoesnotexist.com/)
@@ -83,10 +89,13 @@
     - GANを使ったアニメキャラクター生成
 ## RL
 - [DQN、A3Cなど強化学習の有名アルゴリズムのシンプルなPyTorch実装](https://github.com/seungeunrho/minimalRL)
+
 ## 転移学習
 - [転移学習の体系的な解説](https://twitter.com/shion_honda/status/1135013790041354240?s=12)
+
 ## 声質変換
 - [ディープラーニング声質変換OSS「誰でも好きなキャラの声になれる」レポジトリ become-yukarinなどの関連記事等一覧](https://qiita.com/BURI55/items/e9fdf381087b363c1074)
+
 ## Visualize
 - https://gramener.github.io/visual-vocabulary-vega/
 - [HyperTools](https://github.com/ContextLab/hypertools/blob/master/readme.md)
@@ -99,6 +108,7 @@
 - [AlphaTwirl](https://arxiv.org/pdf/1905.06609.pdf)
     - A Python library that summarizes large event data into
 multivariate categorical data, which can be regarded as generalizations of histograms.
+
 ## Statistical tests
 - [Cheat sheet](https://lindeloev.github.io/tests-as-linear/)
 
