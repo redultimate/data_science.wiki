@@ -22,6 +22,7 @@
 - [DL4US](https://weblab.t.u-tokyo.ac.jp/dl4us/)
 - [機械学習の一連の作業（ハイパラ調整，モデル選択）を自動化するAutoMLを包括的に説明した教科書](https://link.springer.com/content/pdf/10.1007%2F978-3-030-05318-5.pdf)
 - [A Course in Machine Learning](http://ciml.info/)
+- [KalmanFilter](https://www.youtube.com/watch?v=P85JCE3tZWY&app=desktop)
 
 ## Techniques
 - [決定木は本当に変換に依存しないのか?](https://amalog.hateblo.jp/entry/decision-tree-scaling)
