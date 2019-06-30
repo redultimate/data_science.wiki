@@ -86,6 +86,7 @@
 - [京大気候変動論文の追試](https://qiita.com/takedarts/items/e4dffa6f1946361d2098)
 
 ## GAN
+- [まとめ](https://www.slideshare.net/cvpaperchallenge/gan-133159239)
 - [StyleGAN](https://github.com/NVlabs/stylegan)
 - [Generate unknowns](https://thispersondoesnotexist.com/)
     - [その説明記事](https://japanese.engadget.com/2019/02/17/web/)
