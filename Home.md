@@ -36,7 +36,7 @@
 - [Top 10 Statistics Mistakes Made by Data Scientists](https://github.com/d6t/d6t-python/blob/master/blogs/top10-mistakes-statistics.md)
     - [上の「日本語版」](https://tjo.hatenablog.com/entry/2019/06/16/200101)
 - [Troubling Trends in Machine Learning Scholarship](http://approximatelycorrect.com/2018/07/10/troubling-trends-in-machine-learning-scholarship/)
-
+- [機械学習と自動ハイパーパラメタ最適化](https://www.slideshare.net/pfi/ss-152359905)
 ### Kaggle
 - [最近のKaggleに学ぶテーブルデータの特徴量エンジニアリング](https://www.slideshare.net/mlm_kansai/kaggle-138546659)
 - [Kaggleに登録したら次にやること ～ これだけやれば十分闘える！Titanicの先へ行く入門 10 Kernel ～](https://qiita.com/upura/items/3c10ff6fed4e7c3d70f0?utm_content=buffer4b0f8&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
