@@ -31,6 +31,7 @@
 - [時系列データを解析する時に注意すべきこと](https://twitter.com/kitamotoasanobu/status/1125293726018854912?s=12)
 - [時系列データのCV](https://twitter.com/whey_yooguruto/status/1125304862005055493?s=12)
 - [深層学習を用いた画像識別タスクの精度向上テクニック](http://search.ieice.org/bin/pdf_link.php?&category=-&lang=J&year=2019&fname=j102-d_2_34&abst=)
+- [なぜn_estimatorsやepochsをパラメータサーチしてはいけないのか](https://amalog.hateblo.jp/entry/hyper-parameter-search)
 - [畳み込みニューラルネットワークの高精度化と高速化](https://dena.ai/news/201905-stairlab/)
 - [Top 10 Statistics Mistakes Made by Data Scientists](https://github.com/d6t/d6t-python/blob/master/blogs/top10-mistakes-statistics.md)
     - [上の「日本語版」](https://tjo.hatenablog.com/entry/2019/06/16/200101)
