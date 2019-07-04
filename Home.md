@@ -110,7 +110,9 @@
 ## 転移学習
 - [転移学習の体系的な解説](https://twitter.com/shion_honda/status/1135013790041354240?s=12)
 
-## 声質変換
+## 音声
+- [残響除去技術DNN-WPEの公式Python実装](https://twitter.com/kari_tech/status/1146432849056153601?s=12)
+### 声質変換
 - [ディープラーニング声質変換OSS「誰でも好きなキャラの声になれる」レポジトリ become-yukarinなどの関連記事等一覧](https://qiita.com/BURI55/items/e9fdf381087b363c1074)
 
 ## Visualize
