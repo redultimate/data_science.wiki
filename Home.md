@@ -62,6 +62,10 @@
 
 ### AutoML
 - [AutoML TablesをColabで動かすnotebook](https://github.com/GoogleCloudPlatform/python-docs-samples/blob/master/tables/automl/notebooks/census_income_prediction/getting_started_notebook.ipynb)
+
+### DeepGBM
+- [DeepGBM速報](https://twitter.com/pppaaaooo/status/1146368750880530432?s=12)
+
 ## ML on physics
 - [AstroML](http://www.astroml.org/)
 - [AstroAI](http://www-x.phys.se.tmu.ac.jp/deep/mtg201709/wp/)
