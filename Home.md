@@ -118,6 +118,7 @@
 - [AlphaTwirl](https://arxiv.org/pdf/1905.06609.pdf)
     - A Python library that summarizes large event data into
 multivariate categorical data, which can be regarded as generalizations of histograms.
+- [Data visualization guideline](https://material.io/design/communication/data-visualization.html#)
 
 ## Statistical tests
 - [Cheat sheet](https://lindeloev.github.io/tests-as-linear/)
