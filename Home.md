@@ -128,6 +128,7 @@ multivariate categorical data, which can be regarded as generalizations of histo
 
 ## Data sets
 - [まとめ](https://github.com/arXivTimes/arXivTimes/tree/master/datasets)
+- [CommonsenseQA](https://twitter.com/icoxfog417/status/1146227211390689280?s=12)
 - [Google](https://qiita.com/ryuta69/items/90dd8d79b12e10606299?utm_content=buffer5c62b&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 - [Google Image](https://gigazine.net/news/20190509-open-images-v5-iccv-2019/)
 - [Google Dataset Search: Building a search engine for datasets in an open Web ecosystem](https://ai.google/research/pubs/pub47845)
