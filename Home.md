@@ -91,6 +91,8 @@
 ## 時系列データ
 - [京大気候変動論文の追試](https://qiita.com/takedarts/items/e4dffa6f1946361d2098)
 
+## 経済
+- [経済指標予測における高頻度、高次元データの扱い](https://adtech.cyberagent.io/research/archives/2374)
 ## GAN
 - [まとめ](https://www.slideshare.net/cvpaperchallenge/gan-133159239)
 - [StyleGAN](https://github.com/NVlabs/stylegan)
