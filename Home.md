@@ -44,6 +44,7 @@
 
 ## Tools
 - [AI7つ道具](https://twitter.com/tjo_datasci/status/1145361813883613184?s=12)
+- [まとめ](https://github.com/arXivTimes/arXivTimes/tree/master/tools)
 ### github
 - [GitHubでソースコードを追う時に便利なツール Source Graph](https://twitter.com/ok_mozy/status/1129510100580745217?s=12)
 
