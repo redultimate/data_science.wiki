@@ -40,6 +40,7 @@
 - [特徴量重要度にバイアスが生じる状況ご存知ですか？](https://aotamasaki.hatenablog.com/entry/bias_in_feature_importances)
 - [DLはなぜうまく行くかに関する最近の研究](https://twitter.com/icoxfog417/status/1150740336957767680?s=12)
 - [機械学習で入ってはいけないデータが混入する「リーケージ」とその対策 (1/2)](https://monoist.atmarkit.co.jp/mn/articles/1907/16/news009.html)
+- [データ分析における特徴量エンジニアリング](https://speakerdeck.com/s_uryu/feature-engineering-recipes)
 ### Kaggle
 - [最近のKaggleに学ぶテーブルデータの特徴量エンジニアリング](https://www.slideshare.net/mlm_kansai/kaggle-138546659)
 - [Kaggleに登録したら次にやること ～ これだけやれば十分闘える！Titanicの先へ行く入門 10 Kernel ～](https://qiita.com/upura/items/3c10ff6fed4e7c3d70f0?utm_content=buffer4b0f8&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
@@ -97,6 +98,7 @@
     - [様々なSpatial GCN](https://qiita.com/shionhonda/items/0d747b00fe6ddaff26e2)
     - [発展編とこれから](https://qiita.com/shionhonda/items/e11a9cf4699878723844)
 - [Deep Graph Library](https://docs.dgl.ai/tutorials/basics/1_first.html)
+- [グラフ分類の論文をまとめたレポジトリ](https://twitter.com/shion_honda/status/1150999372789796864?s=12)
 
 ## ML with quantum computing
 - [Quantum machine learning](https://www.nature.com/articles/nature23474)
