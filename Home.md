@@ -132,6 +132,7 @@
     - A Python library that summarizes large event data into
 multivariate categorical data, which can be regarded as generalizations of histograms.
 - [Data visualization guideline](https://material.io/design/communication/data-visualization.html#)
+- [GUIツールまとめ](https://twitter.com/ozaken_ai/status/1148409233819353088?s=12)
 
 ## Statistical tests
 - [Cheat sheet](https://lindeloev.github.io/tests-as-linear/)
