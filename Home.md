@@ -39,6 +39,7 @@
 - [機械学習と自動ハイパーパラメタ最適化](https://www.slideshare.net/pfi/ss-152359905)
 - [特徴量重要度にバイアスが生じる状況ご存知ですか？](https://aotamasaki.hatenablog.com/entry/bias_in_feature_importances)
 - [DLはなぜうまく行くかに関する最近の研究](https://twitter.com/icoxfog417/status/1150740336957767680?s=12)
+- [機械学習で入ってはいけないデータが混入する「リーケージ」とその対策 (1/2)](https://monoist.atmarkit.co.jp/mn/articles/1907/16/news009.html)
 ### Kaggle
 - [最近のKaggleに学ぶテーブルデータの特徴量エンジニアリング](https://www.slideshare.net/mlm_kansai/kaggle-138546659)
 - [Kaggleに登録したら次にやること ～ これだけやれば十分闘える！Titanicの先へ行く入門 10 Kernel ～](https://qiita.com/upura/items/3c10ff6fed4e7c3d70f0?utm_content=buffer4b0f8&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
