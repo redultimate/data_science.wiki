@@ -97,6 +97,10 @@
 
 ## 経済
 - [経済指標予測における高頻度、高次元データの扱い](https://adtech.cyberagent.io/research/archives/2374)
+
+## Finance
+- [ファイナンスの時系列データをニューラルネットワークで予測する際のベストプラクティスについて調査した研究](https://twitter.com/hardmaru/status/1147377637280501760)
+
 ## GAN
 - [まとめ](https://www.slideshare.net/cvpaperchallenge/gan-133159239)
 - [StyleGAN](https://github.com/NVlabs/stylegan)
