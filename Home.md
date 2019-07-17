@@ -71,6 +71,8 @@
 ### optuna
 - [A demonstration](https://twitter.com/g_votte/status/1149069747666980864?s=12)
 
+### [EasyDL](http://ai.baidu.com/easydl/)
+
 ## ML on physics
 - [AstroML](http://www.astroml.org/)
 - [AstroAI](http://www-x.phys.se.tmu.ac.jp/deep/mtg201709/wp/)
