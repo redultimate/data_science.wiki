@@ -66,6 +66,9 @@
 ### DeepGBM
 - [DeepGBM速報](https://twitter.com/pppaaaooo/status/1146368750880530432?s=12)
 
+### optuna
+- [A demonstration](https://twitter.com/g_votte/status/1149069747666980864?s=12)
+
 ## ML on physics
 - [AstroML](http://www.astroml.org/)
 - [AstroAI](http://www-x.phys.se.tmu.ac.jp/deep/mtg201709/wp/)
