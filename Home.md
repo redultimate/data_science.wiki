@@ -99,6 +99,7 @@
     - [発展編とこれから](https://qiita.com/shionhonda/items/e11a9cf4699878723844)
 - [Deep Graph Library](https://docs.dgl.ai/tutorials/basics/1_first.html)
 - [グラフ分類の論文をまとめたレポジトリ](https://twitter.com/shion_honda/status/1150999372789796864?s=12)
+- [Graph Kernels: A Survey](https://arxiv.org/abs/1904.12218)
 
 ## ML with quantum computing
 - [Quantum machine learning](https://www.nature.com/articles/nature23474)
