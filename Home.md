@@ -103,6 +103,7 @@
 
 ## ML with quantum computing
 - [Quantum machine learning](https://www.nature.com/articles/nature23474)
+- [量子機械学習のPyTorchライブラリ](https://twitter.com/ashigirl96/status/1152253799567745024?s=12)
 
 ## 時系列データ
 - [京大気候変動論文の追試](https://qiita.com/takedarts/items/e4dffa6f1946361d2098)
