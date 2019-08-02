@@ -3,6 +3,12 @@
 - [講義資料](講義資料)
 - [チュートリアル](チュートリアル)
 
+# ツール
+
+
+- [Git](https://github.com/redultimate/utility/wiki)
+- [LaTeX](https://github.com/redultimate/utility/wiki)
+
 # コンテスト
 - [コンテスト一覧](コンテスト一覧)
 
