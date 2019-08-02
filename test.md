@@ -46,12 +46,6 @@
 ## 時系列データ
 - [京大気候変動論文の追試](https://qiita.com/takedarts/items/e4dffa6f1946361d2098)
 
-## 経済
-- [経済指標予測における高頻度、高次元データの扱い](https://adtech.cyberagent.io/research/archives/2374)
-
-## Finance
-- [ファイナンスの時系列データをニューラルネットワークで予測する際のベストプラクティスについて調査した研究](https://twitter.com/hardmaru/status/1147377637280501760)
-
 ## 転移学習
 - [転移学習の体系的な解説](https://twitter.com/shion_honda/status/1135013790041354240?s=12)
 
