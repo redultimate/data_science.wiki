@@ -2,8 +2,8 @@
 - [こういう感じで作りたい](https://github.com/keigohtr/kaggle-ipynb-template)
 
 # 講義資料やチュートリアル
-- [講義資料](講義資料)
-- [チュートリアル](チュートリアル)
+- [講義資料集](講義資料集)
+- [チュートリアル集](チュートリアル集)
 
 # ツール
 - [AI7つ道具](https://twitter.com/tjo_datasci/status/1145361813883613184?s=12)
