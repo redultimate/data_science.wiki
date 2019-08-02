@@ -6,9 +6,12 @@
 - [チュートリアル](チュートリアル)
 
 # ツール
+- [AI7つ道具](https://twitter.com/tjo_datasci/status/1145361813883613184?s=12)
+- [まとめ](https://github.com/arXivTimes/arXivTimes/tree/master/tools)
 ## モデル
 - [XGBoost](XGBoost)
 - [InterpretML](InterpretML)
+- [AutoML](AutoML)
 
 ## 最適化
 - [optuna](optuna)
