@@ -1,5 +1,4 @@
 # Notebooks
-- [こういう感じで作りたい](https://github.com/keigohtr/kaggle-ipynb-template)
 - [Conferences on ML and related areas](http://www.kamishima.net/archive/MLDMAImap.pdf)
 # References
 - [Kamishima](http://www.kamishima.net/jp/kaisetsu/)
@@ -11,19 +10,6 @@
 - [統計学を使った社会科学系の論文](https://togetter.com/li/1342003)
 - [良い組織を作る方法](https://twitter.com/atsushi_twi/status/1138425511141494785?s=12)
 
-## Contests
-- [IDAO](https://github.com/yandexdataschool/IDAO-2019-muon-id)
-- [SIGNATE](https://signate.jp/)
-
-## Tutorials
-- [DL using PyTorch](http://cs230.stanford.edu/)
-- [DL基礎講座](https://deeplearning.jp/)
-- [Chainer DL](https://tutorials.chainer.org/ja/)
-- [DL4US](https://weblab.t.u-tokyo.ac.jp/dl4us/)
-- [機械学習の一連の作業（ハイパラ調整，モデル選択）を自動化するAutoMLを包括的に説明した教科書](https://link.springer.com/content/pdf/10.1007%2F978-3-030-05318-5.pdf)
-- [A Course in Machine Learning](http://ciml.info/)
-- [KalmanFilter](https://www.youtube.com/watch?v=P85JCE3tZWY&app=desktop)
-- [データ間の距離についての講義資料](https://www.slideshare.net/SeiichiUchida/21-77833992)
 ## Techniques
 - [決定木は本当に変換に依存しないのか?](https://amalog.hateblo.jp/entry/decision-tree-scaling)
     - 線形変換には依存しないが, 非線形変換の場合は結果が微妙に変わることがあるようだ.
@@ -48,38 +34,13 @@
 - [Kaggle Tokyo Meetup#6のログ](https://twitter.com/g_votte/status/1149069747666980864?s=12)
 
 ## Tools
-- [AI7つ道具](https://twitter.com/tjo_datasci/status/1145361813883613184?s=12)
-- [まとめ](https://github.com/arXivTimes/arXivTimes/tree/master/tools)
-### github
-- [GitHubでソースコードを追う時に便利なツール Source Graph](https://twitter.com/ok_mozy/status/1129510100580745217?s=12)
+
 
 ### Environment
 - [Dockerでデータ分析環境を手軽に作る方法](https://amalog.hateblo.jp/entry/data-analysis-docker)
 ### [CompEngine](https://arxiv.org/abs/1905.01042)
 - 時系列データの解析
 
-### XGBoost
-- [How it works](https://speakerdeck.com/hoxomaxwell/dive-into-xgboost)
-- [Santander Product RecommendationのアプローチとXGBoostの小ネタ](https://speakerdeck.com/rsakata/santander-product-recommendationfalseapurotitoxgboostfalsexiao-neta?slide=2)
-
-### InterpretML
-- [InterpretML](https://github.com/Microsoft/interpret)
-
-### AutoML
-- [AutoML TablesをColabで動かすnotebook](https://github.com/GoogleCloudPlatform/python-docs-samples/blob/master/tables/automl/notebooks/census_income_prediction/getting_started_notebook.ipynb)
-
-### DeepGBM
-- [DeepGBM速報](https://twitter.com/pppaaaooo/status/1146368750880530432?s=12)
-
-### optuna
-- [A demonstration](https://twitter.com/g_votte/status/1149069747666980864?s=12)
-
-### [EasyDL](http://ai.baidu.com/easydl/)
-
-## ML on physics
-- [AstroML](http://www.astroml.org/)
-- [AstroAI](http://www-x.phys.se.tmu.ac.jp/deep/mtg201709/wp/)
-- [天文学におけるデータ科学的方法](https://sites.google.com/view/astrodatascience2019/home)
 
 ## ML on computer vision
 - [9 Applications of Deep Learning for Computer Vision](https://machinelearningmastery.com/applications-of-deep-learning-for-computer-vision/)
@@ -151,10 +112,3 @@ multivariate categorical data, which can be regarded as generalizations of histo
 
 ## Statistical tests
 - [Cheat sheet](https://lindeloev.github.io/tests-as-linear/)
-
-## Data sets
-- [まとめ](https://github.com/arXivTimes/arXivTimes/tree/master/datasets)
-- [CommonsenseQA](https://twitter.com/icoxfog417/status/1146227211390689280?s=12)
-- [Google](https://qiita.com/ryuta69/items/90dd8d79b12e10606299?utm_content=buffer5c62b&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
-- [Google Image](https://gigazine.net/news/20190509-open-images-v5-iccv-2019/)
-- [Google Dataset Search: Building a search engine for datasets in an open Web ecosystem](https://ai.google/research/pubs/pub47845)
