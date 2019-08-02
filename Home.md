@@ -6,8 +6,8 @@
 # ツール
 
 
-- [Git](https://github.com/redultimate/utility/wiki)
-- [LaTeX](https://github.com/redultimate/utility/wiki)
+- [Git](https://github.com/redultimate/utility/wiki#git)
+- [LaTeX](https://github.com/redultimate/utility/wiki#latex)
 
 # コンテスト
 - [コンテスト一覧](コンテスト一覧)
