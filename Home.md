@@ -5,8 +5,16 @@
 - [チュートリアル](チュートリアル)
 
 # ツール
+## モデル
 - [XGBoost](XGBoost)
 - [InterpretML](InterpretML)
+
+## 最適化
+- [optuna](optuna)
+
+## 視覚化
+
+## その他
 - [Git](https://github.com/redultimate/utility/wiki#git)
 - [LaTeX](https://github.com/redultimate/utility/wiki#latex)
 
