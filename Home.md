@@ -12,6 +12,8 @@
 - [XGBoost](XGBoost)
 - [InterpretML](InterpretML)
 - [AutoML](AutoML)
+- [DeepGBM](https://twitter.com/pppaaaooo/status/1146368750880530432?s=12)
+- [EasyDL](http://ai.baidu.com/easydl/)
 
 ## 最適化
 - [optuna](optuna)
