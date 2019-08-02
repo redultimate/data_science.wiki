@@ -33,34 +33,11 @@
 -[Kaggleテーブルデータコンペできっと役立つTipsまとめ](https://naotaka1128.hatenadiary.jp/entry/kaggle-compe-tips)
 - [Kaggle Tokyo Meetup#6のログ](https://twitter.com/g_votte/status/1149069747666980864?s=12)
 
-## Tools
-
-
-### Environment
-- [Dockerでデータ分析環境を手軽に作る方法](https://amalog.hateblo.jp/entry/data-analysis-docker)
-### [CompEngine](https://arxiv.org/abs/1905.01042)
-- 時系列データの解析
-
 
 ## ML on computer vision
 - [9 Applications of Deep Learning for Computer Vision](https://machinelearningmastery.com/applications-of-deep-learning-for-computer-vision/)
 - [深層学習による画像認識の基礎と実践](https://speakerdeck.com/kyamagu/shen-ceng-xue-xi-niyoruhua-xiang-ren-shi-falseji-chu-toshi-jian-rsj-seminar-2019-05-29)
 - [最近の物体検出](https://twitter.com/yu4u/status/1140424398639370240?s=12)
-
-## ML on graph
-- [Generative Graph Convolutional Network for Growing Graphs](https://github.com/arXivTimes/arXivTimes/issues/1135)
-- [Geometric Deep Learning Extension Library for PyTorch](https://github.com/rusty1s/pytorch_geometric)
-    - A library to deal with graphs on PyTorch.
-- [tkipf](https://github.com/tkipf/gcn)
-- [PFN](https://research.preferred.jp/2017/12/chainer-chemistry-beta-release/)
-- [DeepChem](https://deepchem.io/docs/notebooks/graph_convolutional_networks_for_tox21.html)
-- [GCNのまとめのまとめ](https://twitter.com/shion_honda/status/1107794207391924225?s=120)
-    - [GCNの導入](https://qiita.com/shionhonda/items/d27b8f13f7e9232a4ae5)
-    - [様々なSpatial GCN](https://qiita.com/shionhonda/items/0d747b00fe6ddaff26e2)
-    - [発展編とこれから](https://qiita.com/shionhonda/items/e11a9cf4699878723844)
-- [Deep Graph Library](https://docs.dgl.ai/tutorials/basics/1_first.html)
-- [グラフ分類の論文をまとめたレポジトリ](https://twitter.com/shion_honda/status/1150999372789796864?s=12)
-- [Graph Kernels: A Survey](https://arxiv.org/abs/1904.12218)
 
 ## ML with quantum computing
 - [Quantum machine learning](https://www.nature.com/articles/nature23474)
@@ -74,16 +51,6 @@
 
 ## Finance
 - [ファイナンスの時系列データをニューラルネットワークで予測する際のベストプラクティスについて調査した研究](https://twitter.com/hardmaru/status/1147377637280501760)
-
-## GAN
-- [まとめ](https://www.slideshare.net/cvpaperchallenge/gan-133159239)
-- [StyleGAN](https://github.com/NVlabs/stylegan)
-- [Generate unknowns](https://thispersondoesnotexist.com/)
-    - [その説明記事](https://japanese.engadget.com/2019/02/17/web/)
-- [Crypko](https://crypko.ai/#/)
-    - GANを使ったアニメキャラクター生成
-## RL
-- [DQN、A3Cなど強化学習の有名アルゴリズムのシンプルなPyTorch実装](https://github.com/seungeunrho/minimalRL)
 
 ## 転移学習
 - [転移学習の体系的な解説](https://twitter.com/shion_honda/status/1135013790041354240?s=12)
