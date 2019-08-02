@@ -1,4 +1,5 @@
-# テンプレートノートブック
+# テンプレート
+- [こういう感じで作りたい](https://github.com/keigohtr/kaggle-ipynb-template)
 
 # 講義資料やチュートリアル
 - [講義資料](講義資料)
