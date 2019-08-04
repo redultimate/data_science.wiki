@@ -10,6 +10,7 @@
 - [まとめ](https://github.com/arXivTimes/arXivTimes/tree/master/tools)
 ## 機械学習モデル
 - [XGBoost](XGBoost)
+- [LGBM](LGBM)
 - [InterpretML](InterpretML)
 - [AutoML](AutoML)
 - [DeepGBM](https://twitter.com/pppaaaooo/status/1146368750880530432?s=12)
