@@ -8,6 +8,8 @@
 # ツール
 - [AI7つ道具](https://twitter.com/tjo_datasci/status/1145361813883613184?s=12)
 - [まとめ](https://github.com/arXivTimes/arXivTimes/tree/master/tools)
+## フレームワーク
+- [PyTorch](PyTorch)
 ## 機械学習モデル
 - [XGBoost](XGBoost)
 - [LGBM](LGBM)
