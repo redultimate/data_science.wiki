@@ -1,9 +1,10 @@
 # テンプレート
 - [こういう感じで作りたい](https://github.com/keigohtr/kaggle-ipynb-template)
 
-# 講義資料やチュートリアル
+# 資料集
 - [講義資料集](講義資料集)
 - [チュートリアル集](チュートリアル集)
+- [ブログ記事集](ブログ記事集)
 
 # ツール
 - [AI7つ道具](https://twitter.com/tjo_datasci/status/1145361813883613184?s=12)
