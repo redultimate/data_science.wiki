@@ -9,23 +9,23 @@
 # ツール
 - [AI7つ道具](https://twitter.com/tjo_datasci/status/1145361813883613184?s=12)
 - [まとめ](https://github.com/arXivTimes/arXivTimes/tree/master/tools)
-## フレームワーク
+### フレームワーク
 - [PyTorch](PyTorch)
-## 機械学習モデル
+### 機械学習モデル
 - [XGBoost](XGBoost)
 - [LGBM](LGBM)
 - [InterpretML](InterpretML)
 - [AutoML](AutoML)
 - [DeepGBM](https://twitter.com/pppaaaooo/status/1146368750880530432?s=12)
 - [EasyDL](http://ai.baidu.com/easydl/)
-## 解析
+### 解析
 - [CompEngine](https://arxiv.org/abs/1905.01042)
-## 最適化
+### 最適化
 - [optuna](optuna)
 
-## 視覚化
+### 視覚化
 
-## その他
+### その他
 - [Docker](Docker)
 - [Git](https://github.com/redultimate/utility/wiki#git)
 - [LaTeX](https://github.com/redultimate/utility/wiki#latex)
