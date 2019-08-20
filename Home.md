@@ -24,7 +24,8 @@
 - [CompEngine](https://arxiv.org/abs/1905.01042)
 ### 最適化
 - [optuna](optuna)
-
+### 学習管理
+- [COMET](https://www.comet.ml/)
 ### 視覚化
 
 ### その他
